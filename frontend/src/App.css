@@ -1,0 +1,180 @@
+#root {
+  min-height: 100vh;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  background: #111815;
+  color: #e5ece8;
+}
+
+:root[data-theme="dark"] body {
+  background: #111815;
+}
+
+:root[data-theme="dark"] .utility-bar {
+  border-color: #29352f;
+  background: #151e19;
+  color: #d3ddd7;
+}
+
+:root[data-theme="dark"] .utility-language select,
+:root[data-theme="dark"] .utility-language option {
+  background: #151e19;
+  color: #d3ddd7;
+}
+
+:root[data-theme="dark"] .app-page {
+  background: #111815 !important;
+  color: #e5ece8 !important;
+}
+
+:root[data-theme="dark"] .app-page .text-slate-900,
+:root[data-theme="dark"] .app-page .text-slate-800,
+:root[data-theme="dark"] .app-page .text-slate-700,
+:root[data-theme="dark"] .app-page .text-slate-600 {
+  color: #e0e9e3 !important;
+}
+
+:root[data-theme="dark"] .app-page .text-slate-500,
+:root[data-theme="dark"] .app-page .text-slate-400 {
+  color: #a4b1a9 !important;
+}
+
+:root[data-theme="dark"] .app-page .bg-white,
+:root[data-theme="dark"] .app-page .bg-slate-50,
+:root[data-theme="dark"] .app-page .bg-gray-100,
+:root[data-theme="dark"] .app-page #features article {
+  background-color: #18221d !important;
+}
+
+:root[data-theme="dark"] .app-page .border-slate-200,
+:root[data-theme="dark"] .app-page #features article {
+  border-color: #2b3932 !important;
+}
+
+:root[data-theme="dark"] .app-page .site-header {
+  border-color: #2a3731 !important;
+}
+
+:root[data-theme="dark"] .nav-menu-trigger,
+:root[data-theme="dark"] .manager-entry-button {
+  color: #d6e0d9;
+}
+
+:root[data-theme="dark"] .utility-admin-entry {
+  border-color: #3a4b41;
+  background: #18221d;
+  color: #c7d2fe;
+}
+
+:root[data-theme="dark"] .utility-admin-entry:hover,
+:root[data-theme="dark"] .utility-admin-entry:focus-visible {
+  background: #242f3c;
+}
+
+:root[data-theme="dark"] .nav-options-panel {
+  background: #18221d;
+}
+
+:root[data-theme="dark"] .nav-panel-option {
+  color: #e0e9e3;
+}
+
+:root[data-theme="dark"] .nav-panel-heading,
+:root[data-theme="dark"] .nav-panel-option small {
+  color: #a4b1a9;
+}
+
+:root[data-theme="dark"] .app-page main#home > div:first-child {
+  border-color: #2b3932;
+  background-color: #0b130f;
+}
+
+:root[data-theme="dark"] .login-layout,
+:root[data-theme="dark"] .form-panel {
+  border-color: #2b3932;
+  background-color: #18221d;
+}
+
+:root[data-theme="dark"] .form-heading h2,
+:root[data-theme="dark"] .form-field {
+  color: #e0e9e3;
+}
+
+:root[data-theme="dark"] .form-heading > p:last-child,
+:root[data-theme="dark"] .form-note,
+:root[data-theme="dark"] .page-footer {
+  color: #a4b1a9;
+}
+
+:root[data-theme="dark"] .form-field input,
+:root[data-theme="dark"] .form-field select {
+  border-color: #36463d;
+  background: #111815;
+  color: #e5ece8;
+}
+
+:root[data-theme="dark"] .mobile-menu-toggle {
+  color: #e5ece8;
+}
+
+:root[data-theme="dark"] .hamburger-lines i {
+  background: #d4e0d8;
+}
+
+:root[data-theme="dark"] .mobile-navigation-panel {
+  background: #18221d;
+  color: #e0e9e3;
+}
+
+:root[data-theme="dark"] .mobile-navigation-tree details > summary,
+:root[data-theme="dark"] .mobile-navigation-children a,
+:root[data-theme="dark"] .mobile-navigation-children button {
+  color: #e0e9e3;
+}
+
+:root[data-theme="dark"] .mobile-navigation-children small {
+  color: #a4b1a9;
+}
+
+:root[data-theme="dark"] .app-page #features,
+:root[data-theme="dark"] .app-page footer {
+  border-color: #2b3932 !important;
+}
+
+:root[data-theme="dark"] .account-highlight-card {
+  border-color: #2b3932;
+  background: #18221d;
+  box-shadow: none;
+}
+
+:root[data-theme="dark"] .account-highlights-heading h2,
+:root[data-theme="dark"] .account-highlight-card h3 {
+  color: #e0e9e3;
+}
+
+:root[data-theme="dark"] .account-highlights-heading > span,
+:root[data-theme="dark"] .account-highlight-label {
+  color: #9eb5a6;
+}
+
+:root[data-theme="dark"] .account-highlight-link {
+  color: #a5b4fc;
+}
+
+:root[data-theme="dark"] .account-highlight-card p {
+  color: #a4b1a9;
+}
+
+:root[data-theme="dark"] .app-page footer .bg-gray-100 {
+  background-color: #151e19 !important;
+}
+
+:root[data-theme="dark"] .app-page section.border-red-900 {
+  border-color: #2b3932 !important;
+}
+
+.home{
+ font: bold;
+}
